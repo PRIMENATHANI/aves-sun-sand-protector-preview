@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>head-ring</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <path id="brim" d="M80.593 148.148 L80.593 152.889 C85.333 158.222 106.667 162.37 128.593 162.37 C150.519 162.37 171.852 158.222 176.593 152.889 L176.593 148.148 Z" fill="#808080" stroke="#231f20" stroke-width="2.318" stroke-miterlimit="10"/>
+      <path id="shell" d="M80.593 148.148 L80.593 130.37 C80.593 109.63 104.889 85.333 128.593 85.333 C152.296 85.333 176.593 109.63 176.593 130.37 L176.593 148.148 Z" fill="#808080" stroke="#231f20" stroke-width="2.318" stroke-miterlimit="10"/>
+      <path id="ring" d="M43.128 127.904 C43.128 80.776 81.333 42.571 128.461 42.571 C175.589 42.571 213.794 80.776 213.794 127.904 C213.794 175.032 175.589 213.237 128.461 213.237 C81.333 213.237 43.128 175.032 43.128 127.904 Z" fill="none" stroke="#039047" stroke-width="8.532" stroke-miterlimit="10"/>
+      <path id="ridge-highlight" d="M120.296 89.363 C130.37 88.415 139.852 89.6 146.252 92.8 L144.119 133.333 L142.933 133.333 L142.578 95.526 C136.296 92.681 129.185 91.259 120.296 91.259 Z" fill="#b2b2b2"/>
+      <path id="ridge-left" d="M109.274 88.889 L118.281 148.148" fill="none" stroke="#231f20" stroke-width="2.318" stroke-miterlimit="10"/>
+      <path id="ridge-right" d="M149.096 88.889 L139.141 148.148" fill="none" stroke="#231f20" stroke-width="2.318" stroke-miterlimit="10"/>
+      <path id="slot-left" d="M92.444 136.296 L104.296 136.296 L104.296 148.148 L92.444 148.148 Z" fill="#808080" stroke="#231f20" stroke-width="2.318" stroke-miterlimit="10"/>
+      <path id="slot-right" d="M152.889 136.296 L164.504 136.296 L164.504 148.148 L152.889 148.148 Z" fill="#808080" stroke="#231f20" stroke-width="2.318" stroke-miterlimit="10"/>
+      <path id="tab-left" d="M77.037 136.296 L80.83 136.296 L80.83 148.148 L77.037 148.148 Z" fill="#808080" stroke="#231f20" stroke-width="2.318" stroke-miterlimit="10"/>
+      <path id="tab-right" d="M176.593 136.296 L180.385 136.296 L180.385 148.148 L176.593 148.148 Z" fill="#808080" stroke="#231f20" stroke-width="2.318" stroke-miterlimit="10"/>
+      <path id="brim-line" d="M77.037 148.148 L180.385 148.148" fill="none" stroke="#231f20" stroke-width="2.318" stroke-miterlimit="10"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product | AVES Safety</title>
+<meta name="description" content="AVES Safety product: features, standards and specification.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/vendor/lenis.css">
+<link rel="stylesheet" href="assets/css/aves.css">
+<link rel="stylesheet" href="assets/css/product.css">
+<script>(function(d){var s=/[?&]still=1/.test(location.search),r=matchMedia('(prefers-reduced-motion: reduce)').matches;
+d.classList.add(s?'still':r?'reduce':'js-motion');if(!s&&!r)setTimeout(function(){if(!window.__avesReady)d.classList.remove('js-motion')},4000)})(document.documentElement);</script>
+</head>
+<body data-nav="products">
+<div data-chrome="top"></div>
+<!-- The product template (assets/js/product.js) renders this page from its JSON, then loads aves.js. -->
+<main id="main" class="pd-main" data-product=""></main>
+<script>
+/* One page for every product: product.html?p=<slug> reads assets/data/p/<slug>.json. Unknown or missing slug: the 404 page. */
+(function () {
+  var m = /[?&]p=([a-z0-9-]+)/.exec(location.search), main = document.getElementById('main');
+  if (!m) { location.replace('404.html'); return; }
+  main.setAttribute('data-product', 'assets/data/p/' + m[1] + '.json');
+  fetch('assets/data/p/' + m[1] + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (P) {
+    document.title = P.title + ' | AVES Safety';
+    var d = document.querySelector('meta[name="description"]'); if (d && P.metaDescription) d.setAttribute('content', P.metaDescription);
+  }).catch(function () { location.replace('404.html'); });
+})();
+</script>
+<div data-chrome="footer"></div>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/SplitText.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/product.js"></script>
+</body>
+</html>

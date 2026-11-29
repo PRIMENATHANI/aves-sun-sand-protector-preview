@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>respiratory-ring</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <path id="strap-lower-left" d="M87.704 139.852 C80.593 144 72.889 151.111 72.889 155.852 C72.889 158.696 75.852 158.815 82.963 158.815 C90.074 158.815 97.185 158.696 103.704 158.696" fill="none" stroke="#231f20" stroke-width="3.081" stroke-linecap="round" stroke-miterlimit="10"/>
+      <path id="ring" d="M43.128 127.904 C43.128 80.776 81.333 42.571 128.461 42.571 C175.589 42.571 213.794 80.776 213.794 127.904 C213.794 175.032 175.589 213.237 128.461 213.237 C81.333 213.237 43.128 175.032 43.128 127.904 Z" fill="none" stroke="#039047" stroke-width="8.532" stroke-miterlimit="10"/>
+      <path id="strap-upper" d="M87.704 126.815 C79.407 125.63 77.037 121.481 77.037 116.741 C77.037 101.333 97.185 79.407 128 79.407 C158.815 79.407 179.556 101.333 179.556 116.741 C179.556 123.852 175.407 126.815 167.111 126.815" fill="none" stroke="#231f20" stroke-width="3.081" stroke-linecap="round" stroke-miterlimit="10"/>
+      <path id="strap-lower-right" d="M167.704 139.852 C174.222 142.815 181.926 151.111 181.926 155.852 C181.926 160 177.778 161.185 171.852 161.185 C164.741 161.185 158.815 159.407 152.889 157.63" fill="none" stroke="#231f20" stroke-width="3.081" stroke-linecap="round" stroke-miterlimit="10"/>
+      <path id="body" d="M114.963 97.541 L140.444 97.541 C143.407 98.015 145.778 99.556 148.148 101.333 L158.222 107.259 C163.556 110.815 167.704 114.963 168.533 119.704 L168.533 139.852 C166.519 149.926 151.704 161.778 127.407 171.259 C103.111 161.778 88.296 149.926 86.163 139.852 L86.163 119.704 C87.111 114.963 91.259 110.815 96.593 107.259 L106.074 101.333 C108.444 99.556 111.407 98.015 114.963 97.541 Z" fill="#808080" stroke="#231f20" stroke-width="2.318" stroke-linejoin="round"/>
+      <path id="top-panel-line" d="M101.926 110.815 C111.407 103.111 118.519 100.859 126.815 100.859 C135.111 100.859 143.407 103.704 152.296 110.815" fill="none" stroke="#231f20" stroke-width="1.896" stroke-miterlimit="10"/>
+      <path id="seam" d="M125.985 110.815 L127.289 168.889" fill="none" stroke="#b2b2b2" stroke-width="1.185" stroke-miterlimit="10"/>
+      <path id="fold-ul" d="M92.444 118.637 L120.889 111.289" fill="none" stroke="#b2b2b2" stroke-width="1.185" stroke-miterlimit="10"/>
+      <path id="fold-ur" d="M132.741 111.289 L163.319 118.637" fill="none" stroke="#b2b2b2" stroke-width="1.185" stroke-miterlimit="10"/>
+      <path id="fold-ll" d="M93.867 144.474 L120.652 149.452" fill="none" stroke="#b2b2b2" stroke-width="1.185" stroke-miterlimit="10"/>
+      <path id="fold-lr" d="M162.133 144.474 L135.111 149.452" fill="none" stroke="#b2b2b2" stroke-width="1.185" stroke-miterlimit="10"/>
+      <path id="clip-left" d="M117.926 96.356 L122.074 96.356" fill="none" stroke="#231f20" stroke-width="1.659" stroke-miterlimit="10"/>
+      <path id="clip-right" d="M133.096 96.356 L136.296 96.356" fill="none" stroke="#231f20" stroke-width="1.659" stroke-miterlimit="10"/>
+      <path id="tab-left-line" d="M91.259 121.837 L91.259 139.615" fill="none" stroke="#231f20" stroke-width="1.185" stroke-miterlimit="10"/>
+      <path id="tab-right-line" d="M164.03 121.837 L164.03 139.615" fill="none" stroke="#231f20" stroke-width="1.185" stroke-miterlimit="10"/>
+      <path id="valve" d="M97.778 131.556 C97.778 125.992 100.696 121.481 104.296 121.481 C107.896 121.481 110.815 125.992 110.815 131.556 C110.815 137.119 107.896 141.63 104.296 141.63 C100.696 141.63 97.778 137.119 97.778 131.556 Z" fill="#ffffff" stroke="#231f20" stroke-width="2.318" stroke-miterlimit="10"/>
+      <path id="valve-inner" d="M99.081 131.556 C99.081 127.432 100.833 124.089 102.993 124.089 C105.153 124.089 106.904 127.432 106.904 131.556 C106.904 135.679 105.153 139.022 102.993 139.022 C100.833 139.022 99.081 135.679 99.081 131.556 Z" fill="#a6a6a6" stroke="#808080" stroke-width="0.948" stroke-miterlimit="10"/>
+    </g>
+  </g>
+</svg>
